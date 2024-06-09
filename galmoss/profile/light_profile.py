@@ -99,8 +99,6 @@ class Sersic(Ellip, LightProfile):
                          )
              )
              )
-        # np.save("/data/public/ChenM/MIFIT/MANGA/data/g/final_paper_data/ie.npy", I_e.detach().cpu().numpy())
-        # exit()
         return (I_e 
                 * torch.exp(-self.sersic_constant(self.ser_n.value(mode))
                             * ( torch.pow(radius / self.eff_r.value(mode), 
@@ -499,7 +497,7 @@ class Sky(LightProfile):
         grid
             The coordinate grid (galaxy-centered).
         """        
-        return torch.ones_like([0]) * self.sky_bg.value(mode)
+        return torch.ones_like(grid[0]) * self.sky_bg.value(mode)
 
    
 

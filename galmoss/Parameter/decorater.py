@@ -433,7 +433,6 @@ def to_mapping_log_with_value_range(func):
             if isinstance(pix_scale, (int, float)):
                 mapped_parameters = parameters / pix_scale
             else:
-                print(pix_scale)
                 mapped_parameters = parameters / pix_scale.reshape(-1, 1)
         else:
             mapped_parameters = parameters                      

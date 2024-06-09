@@ -45,12 +45,12 @@ The comprehensive dataset object can be formulated utilising the image sets (gal
 
 .. code-block:: python
 
-    dataset = gm.Dataset(
+    dataset = gm.DataSet(
         galaxy_index="J162123.19+322056.4",
         image_path="./J162123.19+322056.4_image.fits",
         sigma_path="./J162123.19+322056.4_sigma.fits",
         psf_path="./J162123.19+322056.4_psf.fits",
-        mask_path="./J162123.19+322056.4_mask.fits"
+        mask_path="./J162123.19+322056.4_mask.fits",
         mask_index=2,
         img_block_path="./test_repo",
         result_path="./test_repo"    

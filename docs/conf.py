@@ -6,7 +6,7 @@ sys.path.insert(0, os.path.abspath('../'))
 project = 'galmoss'
 copyright = '2023, Mi Chen'
 author = 'Mi Chen'
-release = '2.0.7'
+release = '2.0.9'
 
 extensions = ['sphinx.ext.autosummary', 'sphinx.ext.mathjax', 'sphinx.ext.autodoc', 'sphinx.ext.doctest', 'sphinx.ext.intersphinx', 'sphinx.ext.todo', 'sphinx.ext.coverage', 'sphinx.ext.napoleon']
 
