@@ -20,6 +20,8 @@ Note
 =====
 This readthedoc page is still in progress. Please feel free to contact chenmiastro@gmail.com if you meet any problems or issues when using galmoss. 
 
+This project was supported by the Shanghai Academic/Technology Research Leader (22XD1404200) and the China Manned Space Project with No. CMS-CSST-2021-A07.
+
 .. toctree::
    :caption: Installation:
    :maxdepth: 1
